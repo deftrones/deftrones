@@ -20,4 +20,4 @@ ILL MAKE THIS WIFIES THEMED GUYS. TRUST. SOON.
 <p align="center"> ‎ 
 <p align="center"> ⟢‎ ‎ ask to c+h ok?
 <p align="center"> ‎ 
-<p align="center"> ⟢‎‎ ‎ further details in rentry and pronouns.cc im remaking my strawpage and ata SOON
+<p align="center"> ⟢‎‎ ‎ further details in rentry and pronouns.cc im remaking my strawpage and ata SOON (not happening i am so busy)
