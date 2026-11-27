@@ -1,4 +1,4 @@
-ILL MAKE THIS WIFIES THEMED GUYS. TRUST. SOON.
+full remake eventually
 
 <p align="center"> ───═«𓊆
 
